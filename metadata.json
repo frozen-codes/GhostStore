@@ -1,0 +1,8 @@
+{
+  "name": "GhostStore",
+  "description": "A hyperlocal e-commerce platform connecting customers with local sellers, featuring AI-powered inventory management and smart shopping assistants.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
